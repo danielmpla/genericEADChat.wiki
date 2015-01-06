@@ -15,3 +15,6 @@
 ## Datenbank-Funktion:
 * Input: NutzerID, AppId (Empfänger u. Sender), Nachricht, Timestamp
 
+## Nachrichtenverlauf:
+* Input: NutzerID, AppId, x(Anzahl Nachrichten)
+* Output: Liste mit allen x letzten Nachrichten
